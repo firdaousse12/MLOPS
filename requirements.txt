@@ -1,0 +1,7 @@
+
+fastapi
+uvicorn
+scikit-learn
+joblib
+prometheus-client
+prometheus-fastapi-instrumentator
